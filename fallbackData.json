@@ -1,0 +1,142 @@
+{
+  "discover": {
+    "dates": {
+      "maximum": "2025-04-16",
+      "minimum": "2025-03-05"
+    },
+    "page": 1,
+    "results": [
+      {
+        "adult": false,
+        "backdrop_path": "/2Nti3gYAX513wvhp8IiLL6ZDyOm.jpg",
+        "genre_ids": [10751, 35, 12, 14],
+        "id": 950387,
+        "original_language": "en",
+        "original_title": "A Minecraft Movie",
+        "overview": "Four misfits find themselves struggling with ordinary problems when they are suddenly pulled through a mysterious portal into the Overworld: a bizarre, cubic wonderland that thrives on imagination. To get back home, they'll have to master this world while embarking on a magical quest with an unexpected, expert crafter, Steve.",
+        "popularity": 824.7134,
+        "poster_path": "/iPPTGh2OXuIv6d7cwuoPkw8govp.jpg",
+        "release_date": "2025-03-31",
+        "title": "A Minecraft Movie",
+        "video": false,
+        "vote_average": 6.1,
+        "vote_count": 482
+      },
+      {
+        "adult": false,
+        "backdrop_path": "/op3qmNhvwEvyT7UFyPbIfQmKriB.jpg",
+        "genre_ids": [14, 12, 28],
+        "id": 324544,
+        "original_language": "en",
+        "original_title": "In the Lost Lands",
+        "overview": "A queen sends the powerful and feared sorceress Gray Alys to the ghostly wilderness of the Lost Lands in search of a magical power, where the sorceress and her guide, the drifter Boyce must outwit and outfight man and demon.",
+        "popularity": 873.5678,
+        "poster_path": "/iHf6bXPghWB6gT8kFkL1zo00x6X.jpg",
+        "release_date": "2025-02-27",
+        "title": "In the Lost Lands",
+        "video": false,
+        "vote_average": 5.926,
+        "vote_count": 101
+      }
+    ],
+    "total_pages": 49754,
+    "total_results": 995075
+  },
+  "movieDetails": [
+    {
+      "adult": false,
+      "backdrop_path": "/2Nti3gYAX513wvhp8IiLL6ZDyOm.jpg",
+      "belongs_to_collection": {
+        "id": 1461530,
+        "name": "The Minecraft Movie Collection",
+        "poster_path": "/8jMQ2sVZ1RRiYSpcb7Yommo7V4r.jpg",
+        "backdrop_path": "/48TbIdb60bjLvVhj6W71YNvDM2p.jpg"
+      },
+      "budget": 150000000,
+      "genres": [
+        { "id": 10751, "name": "Family" },
+        { "id": 35, "name": "Comedy" },
+        { "id": 12, "name": "Adventure" },
+        { "id": 14, "name": "Fantasy" }
+      ],
+      "homepage": "https://www.minecraft-movie.com",
+      "id": 950387,
+      "imdb_id": "tt3566834",
+      "origin_country": ["US"],
+      "original_language": "en",
+      "original_title": "A Minecraft Movie",
+      "overview": "Four misfits find themselves struggling with ordinary problems when they are suddenly pulled through a mysterious portal into the Overworld: a bizarre, cubic wonderland that thrives on imagination. To get back home, they'll have to master this world while embarking on a magical quest with an unexpected, expert crafter, Steve.",
+      "popularity": 699.0444,
+      "poster_path": "/yFHHfHcUgGAxziP1C3lLt0q2T4s.jpg",
+      "production_companies": [
+        {
+          "id": 174,
+          "logo_path": "/zhD3hhtKB5qyv7ZeL4uLpNxgMVU.png",
+          "name": "Warner Bros. Pictures",
+          "origin_country": "US"
+        },
+        {
+          "id": 923,
+          "logo_path": "/5UQsZrfbfG2dYJbx8DxfoTr2Bvu.png",
+          "name": "Legendary Pictures",
+          "origin_country": "US"
+        }
+      ],
+      "production_countries": [
+        { "iso_3166_1": "SE", "name": "Sweden" },
+        { "iso_3166_1": "US", "name": "United States of America" }
+      ],
+      "release_date": "2025-03-31",
+      "revenue": 552664857,
+      "runtime": 101,
+      "spoken_languages": [
+        {
+          "english_name": "English",
+          "iso_639_1": "en",
+          "name": "English"
+        }
+      ],
+      "status": "Released",
+      "tagline": "Be there and be square.",
+      "title": "A Minecraft Movie",
+      "video": false,
+      "vote_average": 6.08,
+      "vote_count": 528
+    }
+  ],
+  "castAndCrew": [
+    {
+      "id": 950387,
+      "cast": [
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 117642,
+          "known_for_department": "Acting",
+          "name": "Jason Momoa",
+          "original_name": "Jason Momoa",
+          "popularity": 18.2497,
+          "profile_path": "/6dEFBpZH8C8OijsynkSajQT99Pb.jpg",
+          "cast_id": 10,
+          "character": "Garrett",
+          "credit_id": "625db715d266a23317987f90",
+          "order": 0
+        },
+        {
+          "adult": false,
+          "gender": 2,
+          "id": 70851,
+          "known_for_department": "Acting",
+          "name": "Jack Black",
+          "original_name": "Jack Black",
+          "popularity": 12.3774,
+          "profile_path": "/9QKdFKfc3Zi5XwnQHrFukFMpo5o.jpg",
+          "cast_id": 26,
+          "character": "Steve",
+          "credit_id": "65945eb92f8d09093937e312",
+          "order": 1
+        }
+      ]
+    }
+  ]
+}
